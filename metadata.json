@@ -1,0 +1,6 @@
+{
+  "name": "IBM ERP Dashboard",
+  "description": "Enterprise Resource Management dashboard with IBM Carbon Design System aesthetics. Features Sales, Finance, and Inventory tracking with interactive charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
